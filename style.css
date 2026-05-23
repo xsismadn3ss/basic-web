@@ -1,0 +1,9 @@
+html {
+  /* Fondo */
+  background: linear-gradient(0deg, #202020, #383838, #202020);
+}
+
+body {
+  /* agregando estilos para fuenta */
+  color: #b0b0b0;
+}
