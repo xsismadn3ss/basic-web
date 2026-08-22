@@ -43,7 +43,25 @@ body {
   display: flex;
   flex-direction: row;
   justify-content:space-evenly;
+
+  span{
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+  }
+
+  button{
+    border-radius: 0.5rem;
+    border: #3c3c3c 3px solid;
+    transition: ease-in-out 250ms;
+  }
+
+  button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+  }
 }
+
 
 #colores{
   display: flex;
