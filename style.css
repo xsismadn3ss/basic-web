@@ -8,6 +8,7 @@ body {
   border-radius: 0.5rem;
   overflow: hidden;
   width: 10cm;
+  box-shadow: 5px 10px 20px 2px rgba(0,0,0, 0.3);
 }
 
 #contenedor-superior{
@@ -99,4 +100,5 @@ body {
   text-align: end;
   margin-top: 0;
   font-weight: bold;
+  text-shadow: 1px 1px 5px #272727;
 }
