@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakpoints</title>
+</head>
+<body>
+    <a href="../index.html"></a>
+    <h1>Texto de ejemplo</h1>
+</body>
+<style>
+    h1{
+        transition: all ease 300ms;
+    }
+
+    /* Estilo para laptop */
+    @media (min-width: 770px) {
+        h1{
+            font-size: 5rem;
+        }
+    }
+
+    /* Estilo para tablet */
+    @media (max-width: 768px) and (min-width: 426px) {
+        h1{
+            font-size: 3rem;
+        }
+    }
+
+    /* Estilo para telefono */
+    @media (max-width:425px) {
+        h1{
+            font-size: 2rem;
+        }
+    }
+</style>
+</html>

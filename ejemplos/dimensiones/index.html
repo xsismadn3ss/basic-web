@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimensiones</title>
+</head>
+<body>
+    <a href="../index.html">Ejemplos</a>
+    <br>
+    <section>
+        <h2>Unidades absolutas</h2>
+        <div class="box b1"></div>
+        <div class="box b2"></div>
+        <div class="box b3"></div>
+        
+        <hr>
+
+        <h2>Unidades relativas</h2>
+        <div class="box b4"></div>
+        <div class="box b5"></div>
+        <div class="box b6"></div>
+    </section>
+</body>
+<style>
+    .box{
+        background-color: red;
+        padding: 1rem;
+        border-radius: 0.5rem;
+    }
+
+    h2{
+        font-size: 2rem;
+    }
+
+    section{
+        display: flex;
+        flex-direction: column;
+
+        div{
+            margin: 5px;
+        }
+    }
+
+    .b1{
+        width: 20px;
+    }
+
+    .b2{
+        width: 5cm;
+    }
+
+    .b3{
+        width: 1in;
+    }
+
+    .b4{
+        width: 50%;
+    }
+
+    .b5{
+        width: 10rem;
+    }
+
+    .b6{
+        width: 20vw;
+    }
+</style>
+</html>
